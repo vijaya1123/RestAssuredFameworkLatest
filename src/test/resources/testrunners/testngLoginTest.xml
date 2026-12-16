@@ -7,7 +7,12 @@
  
 	<test name="Parallel Tests" thread-count="2">
 		<classes>
-			<class name="testcases.LoginTests" />
+            <class name="testcases.LoginTests" />
+            <class name="testcases.CartTests" />
+            <class name="testcases.UserTests" />
+            <class name="testcases.ProductTests" />
+            <class name="testcases.SchemaTests" />
+            <class name="testcases.ProductDataDrivenTest" />
 		</classes>
 	</test>
 </suite>
